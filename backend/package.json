@@ -1,0 +1,23 @@
+{
+  "name": "blinkit-drinks-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Blinkit Drinks Clone",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "keywords": ["blinkit", "drinks", "ecommerce"],
+  "author": "Sudheer Yadav",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.6.3",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
